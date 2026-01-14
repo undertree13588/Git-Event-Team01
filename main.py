@@ -4,7 +4,7 @@ def main():
         print("1: まつかん")
         print("2: undertree")
         print("3: もりりん")
-        print("q: 終了")
+        print("1/14: undertree練習")
 
         choice = input("> ")
 
@@ -14,8 +14,8 @@ def main():
             print("undertreeが選ばれました。")
         elif choice == "3":
             print("もりりんが選ばれました。")
-        elif choice == "q":
-            print("プログラムを終了します。")
+        elif choice == "1/14":
+            print("undertree練習。")
             break
         else:
             print("無効な入力です。もう一度選択してください。")
